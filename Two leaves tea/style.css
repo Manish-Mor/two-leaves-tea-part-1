@@ -1,0 +1,336 @@
+@font-face {
+    font-family: reckless;
+    src: url(./fonts/RecklessCondensedS-TRIAL-Book.woff);
+}
+@font-face {
+    font-family: figtree;
+    src: url(./fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+@font-face {
+    font-family:monomedium;
+    src: url(./fonts/RobotoMono-Medium.ttf);
+}
+@font-face {
+    font-family: midnightsemi;
+    src: url(./fonts/midnight-sans-rd-12-semibold-trial.otf);
+}
+
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:sans-serif;
+  
+  width: 100%;
+  height: 100%;
+}
+#section1{
+    width: 100%;
+    min-height: 80vh;
+background-image: url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=720);
+ background-position: center;
+/* background-size: 210% 110%; */
+background-size:  55rem;
+
+
+
+ 
+ 
+
+ 
+}
+
+.offer{
+    
+    background-color: #2A2857;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    padding: 0.2rem;
+
+
+}
+.offer h3{
+    font-size: clamp(0.8rem, 1.5vw, 3rem);
+    font-family: monomedium;
+    font-weight: 300;
+}
+
+#navbar{
+    display: flex;
+    max-width: 95%;
+    height: 5rem;
+    /* border: 0.1rem solid black; */
+    background-color: #fff;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 0 1rem; */
+    border-radius: 1rem;
+    transform: translate(3%,15%);
+    
+}
+.firstnav{
+    display: flex
+}
+.firstnav i{
+    font-size: 2rem;
+    opacity: 50%;
+    padding: 0 1rem;
+}
+.firstnav i:hover{
+    transform: scale(0.9,0.9);
+    
+}
+.firstnav p{
+    display: none;
+    position: relative;
+}
+.firstnav i{ display: none;}
+.firstnav i:nth-child(4){
+    display: flex;
+}
+
+
+
+.firstnav p::after, .thirdnav p::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;        
+    bottom: 0;
+    left: 0;
+    background-color: #2A2857;
+    transform: scaleX(0); 
+    transform-origin: bottom right; 
+    transition: transform 0.3s ease-out;
+}
+
+.firstnav p:hover::after, .thirdnav p:hover::after {
+    transform: scaleX(1); 
+    transform-origin: bottom left;
+}
+
+
+
+
+.secondnav{
+    display: flex;
+}
+.secondnav img{
+    width: 7rem;
+    height: 3rem;
+}
+.thirdnav{
+    display: flex;
+    justify-content: space-between;
+}
+.thirdnav p{
+    display: none;
+     font-size: clamp(1rem, 1vw,2rem);
+     position: relative;
+}
+.thirdnav i{
+    font-size: 2rem;
+    opacity: 50%;
+    padding: 0 1rem;
+    
+}
+.thirdnav i:hover{
+    transform: scale(0.9,0.9);
+}
+
+
+#section1-centertext{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#section1-centertext {
+    height: 80vh
+}
+
+.center-second{
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+   
+}
+.center-second h1{
+    font-size: clamp(3.8rem, 4vw, 4rem);
+    text-align: center;
+    padding: 0% 5%;
+    font-family: reckless;
+    color: #FBF9EB;
+    font-weight: 100;
+}
+.center-second button{
+   padding: 0.8rem 38%;
+    border-radius: 2.1rem;
+    color: #fff;
+    background-color: #2A2857;
+    font-size: 1.1rem;
+    font-family: figtree;
+    position: relative; /* Add this */
+    z-index: 10;
+    border: 1px solid #2A2857;
+}
+.center-second button:hover{
+    background-color: #fff;
+    color: #2A2857;
+}
+.center-second p{
+    font-size: clamp(1rem, 1vw, 1rem);
+    text-align: center;
+    padding: 0 0.5rem;
+    font-family: figtree;
+    color: #FBF9EB;
+}
+#imagefixed{
+    position: fixed;
+   background-color: #FBF9EB;
+   border-radius: 50%;
+    left: 2%;
+    top: 93%;
+    width: 3rem;
+    height: auto;
+    z-index: 11;
+}
+#imagefixed:hover{
+     transform: scale(1.1,1.1);
+}
+.downcontent{
+    position: absolute;
+    top: 95vh;
+    right: 1.5rem;
+   width: 3rem;
+   height: 3rem;
+}
+
+
+
+#section2{
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   background-color:#FBF9EB;
+}
+#section2 h1{
+    font-size: clamp(2rem,5vw,5rem);
+    padding: 10%;
+    font-family: reckless;
+    font-weight: 100;
+}
+.best-seller h1{
+    font-size: clamp(3rem, 6vw, 6rem);
+    display: inline-block;
+    padding: 0 0.5rem;
+    font-family: midnightsemi;
+    background-color: #DAAEEA;
+    margin-left: 2rem;
+    transform: rotate(-5deg);
+    border: 2px solid black;
+    border-radius: 1rem;
+}
+
+@media (min-width: 1024px){
+    .firstnav p{ 
+        /* display: block; */
+    font-size: clamp(1rem, 1.5vw,1.5rem);
+    display: flex;
+    gap: 0.4rem;
+   margin-left: 1rem;
+    font-family: reckless;
+    align-items: center;
+    }
+    .firstnav p i{
+        font-size: clamp(1rem, 2vw, 5rem);
+    }
+    #navbar #menuicon{
+        display: none;
+    }
+    .thirdnav p{
+        /* display: block;                                              */
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        white-space: nowrap;
+        /* gap: 5rem; */
+        /* padding:0% 4%; */
+        
+        margin-left: 0.9rem;
+        font-family: monomedium;
+    }
+.firstnav i{display: flex;}
+.firstnav i :nth-child(4){
+    display: none;
+}
+
+
+
+    #section1{
+        background-image: url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=3200);
+        /* width: 110%;
+    height: 90vh; */
+      background-position: center;
+      background-size: cover;
+     
+    }
+
+    #section1-centertext{
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin-left: 2rem;
+    }
+    .center-second{
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        margin-bottom: 3vh;
+        
+        
+    }
+    .center-second h1{
+        width: 25vw;
+        padding: 0%;
+        text-align: left;
+
+
+    }
+    .center-second p{
+        padding: 0%;
+        text-align: left;
+        width: 37vw;
+    }
+    .center-second button{
+        padding:0.9rem 5%;
+        border-radius: 3rem;
+        font-size: 1.5rem;
+         
+    }
+    .center-second button:hover{
+    background-color: #fff;
+    color: #2A2857;
+     }
+    .best-seller{
+        display: flex;
+        justify-content: center;
+        
+    }
+}
